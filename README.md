@@ -3,11 +3,11 @@
 
 <br/>
 
-- 🔭 I’m currently working on **decentralized applications & backend APIs**
-- 🌱 I’m currently learning **Python, JavaScript, FastAPI, Solidity, and system design**
-- 👯 I’m looking to collaborate on **open-source software, FinTech, and Web3 projects**
-- 💬 Ask me about **Python, Linux servers, APIs, Web3, and node operations**
-- 📫 How to reach me: **[mehmetgunn24@gmail.com](mailto:mehmetgunn24@gmail.com)**
+-  I’m currently working on **decentralized applications & backend APIs**
+-  I’m currently learning **Python, JavaScript, FastAPI, Solidity, and system design**
+-  I’m looking to collaborate on **open-source software, FinTech, and Web3 projects**
+-  Ask me about **Python, Linux servers, APIs, Web3, and node operations**
+-  How to reach me: **[mehmetgunn24@gmail.com](mailto:mehmetgunn24@gmail.com)**
 
 <br/>
 
