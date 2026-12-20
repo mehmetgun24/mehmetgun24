@@ -4,25 +4,14 @@
 
 <br/>
 
-- 🔭 I’m currently working on **decentralized applications & backend APIs**
-- 🌱 I’m currently learning **Python, JavaScript, FastAPI, Solidity, and system design**
-- 👯 I’m looking to collaborate on **open-source software, FinTech, and Web3 projects**
-- 💬 Ask me about **Python, Linux servers, APIs, Web3, and node operations**
-- 📫 How to reach me: **[mehmetgun@example.com](mailto:mehmetgun@example.com)**
+-  I’m currently working on **decentralized applications & backend APIs**
+-  I’m currently learning **Python, JavaScript, FastAPI, Solidity, and system design**
+-  I’m looking to collaborate on **open-source software, FinTech, and Web3 projects**
+-  Ask me about **Python, Linux servers, APIs, Web3, and node operations**
+-  How to reach me: **[mehmetgunn24@example.com](mailto:mehmetgunn24@example.com)**
 
 <br/>
 
-### Connect with me:
-<p align="left">
-  <a href="https://twitter.com/kullaniciadi" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="30" width="40" />
-  </a>
-  <a href="https://linkedin.com/in/kullaniciadi" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
-
-<br/>
 
 ### Languages and Tools:
 <p align="left">
